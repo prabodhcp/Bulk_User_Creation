@@ -1,0 +1,15 @@
+uspd1b1,Fr33d0mL@b
+uspd1b2,Fr33d0mL@b
+uspd1b3,Fr33d0mL@b
+uspd2b1,Fr33d0mL@b
+uspd2b2,Fr33d0mL@b
+uspd2b3,Fr33d0mL@b
+uspd3b1,Fr33d0mL@b
+uspd3b2,Fr33d0mL@b
+uspd3b3,Fr33d0mL@b
+uspd4b1,Fr33d0mL@b
+uspd4b2,Fr33d0mL@b
+uspd4b3,Fr33d0mL@b
+uspd5b1,Fr33d0mL@b
+uspd5b2,Fr33d0mL@b
+uspd5b3,Fr33d0mL@b
